@@ -54,4 +54,3 @@ Columns starting with `sim_` are hidden generator parameters. Hide them from the
 - `catalog.py`: source catalog, skill taxonomy, projects and base tasks
 - `generate.py`: seeded generator
 - `validate.py`: coverage, consistency, privacy and determinism checks
-- `validation_report.md`: latest validation run
